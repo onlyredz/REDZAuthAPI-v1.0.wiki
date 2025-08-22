@@ -127,7 +127,7 @@ dotnet restore && dotnet run
 - **[Security Guide](Security-Guide)** - Production security considerations
 
 ### 🌍 International
-- **[Documentação em Português](PT-BR-FULL-GUIDE)** - Complete Portuguese documentation
+- **[Documentação em Português](https://github.com/onlyredz/REDZAuthAPI-v1.0/wiki/PT‐BR-FULL-GUIDE)** - Complete Portuguese documentation
 
 ## ⚠️ Security Notice
 
