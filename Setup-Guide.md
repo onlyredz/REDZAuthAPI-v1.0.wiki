@@ -1,5 +1,3 @@
-# Setup Guide - REDZAuth API
-
 ## 📋 Prerequisites
 
 Before running this application, ensure you have:
