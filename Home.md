@@ -244,7 +244,7 @@ For support and questions:
 - **[Security Guide](Security-Guide)** - Production security checklist
 - **[Configuration Guide](Configuration)** - All configuration options
 - **[Quick Start](Quick-Start)** - 5-minute setup
-- **[Portuguese Documentation](Documentação-em-Português)** - Documentação em Português
+- **[Portuguese Documentation](PT-BR-FULL-GUIDE)** - Documentação em Português
 
 ---
 
