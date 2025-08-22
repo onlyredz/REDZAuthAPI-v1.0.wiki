@@ -127,7 +127,7 @@ dotnet restore && dotnet run
 - **[Security Guide](Security-Guide)** - Production security considerations
 
 ### 🌍 International
-- **[Documentação em Português](Documentação-em-Português)** - Complete Portuguese documentation
+- **[Documentação em Português](PT-BR-FULL-GUIDE)** - Complete Portuguese documentation
 
 ## ⚠️ Security Notice
 
