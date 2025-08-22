@@ -1,5 +1,5 @@
 
-# Documentação em Português - REDZAuth API
+# Documentação em Português 🇧🇷 
 
 ## 📋 Visão Geral
 
