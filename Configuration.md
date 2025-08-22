@@ -1,5 +1,3 @@
-# Configuration Guide - REDZAuth API
-
 ## 📋 Overview
 
 This guide covers all configuration options available in the REDZAuth API, including database settings, security configurations, and webhook setup.
