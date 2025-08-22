@@ -1,5 +1,3 @@
-# Security Guide - REDZAuth API
-
 ## 📋 Overview
 
 This guide covers security considerations, best practices, and recommendations for deploying the REDZAuth API in production environments.
