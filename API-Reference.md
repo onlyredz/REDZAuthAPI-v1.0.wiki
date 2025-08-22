@@ -1,5 +1,3 @@
-# API Reference - REDZAuth API
-
 ## 📋 Overview
 
 This document provides a comprehensive reference for all API endpoints, request/response formats, and usage examples.
