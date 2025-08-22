@@ -1,5 +1,3 @@
-# Quick Start Guide - REDZAuth API
-
 ## 🚀 Get Up and Running in 5 Minutes
 
 ### Prerequisites
