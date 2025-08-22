@@ -1,4 +1,4 @@
-## 📋 Prerequisites
+## 📋 Pré Requisites
 
 Before running this application, ensure you have:
 
